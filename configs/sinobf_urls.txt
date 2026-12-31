@@ -1,0 +1,200 @@
+https://zenodo.org/api/records/18844048/files/Central_Henan_Hebi_SinoBF-1.zip/content
+  out=Central_Henan_Hebi_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Central_Hunan_Changsha_SinoBF-1.zip/content
+  out=Central_Hunan_Changsha_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/South_Guangdong_Dongguan_SinoBF-1.zip/content
+  out=South_Guangdong_Dongguan_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/North_Shanxi_Shuozhou_SinoBF-1.zip/content
+  out=North_Shanxi_Shuozhou_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Shandong_Linyi_SinoBF-1.zip/content
+  out=East_Shandong_Linyi_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/South_Guangdong_Guangzhou_SinoBF-1.zip/content
+  out=South_Guangdong_Guangzhou_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/South_Guangxi_Nanning_SinoBF-1.zip/content
+  out=South_Guangxi_Nanning_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Jiangxi_Nanchang_SinoBF-1.zip/content
+  out=East_Jiangxi_Nanchang_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Northeast_Jilin_Liaoyuan_SinoBF-1.zip/content
+  out=Northeast_Jilin_Liaoyuan_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Fujian_Xiamen_SinoBF-1.zip/content
+  out=East_Fujian_Xiamen_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/North_Beijing_SinoBF-1.zip/content
+  out=North_Beijing_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Shandong_Weihai_SinoBF-1.zip/content
+  out=East_Shandong_Weihai_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Jiangsu_Zhenjiang_SinoBF-1.zip/content
+  out=East_Jiangsu_Zhenjiang_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Central_Hunan_Yueyang_SinoBF-1.zip/content
+  out=Central_Hunan_Yueyang_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/South_Hongkong_SinoBF-1.zip/content
+  out=South_Hongkong_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Southwest_Sichuan_Zigong_SinoBF-1.zip/content
+  out=Southwest_Sichuan_Zigong_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/01_SinoBF-1_User%20Guides.pdf/content
+  out=01_SinoBF-1_User Guides.pdf
+https://zenodo.org/api/records/18844048/files/East_Zhejiang_Shaoxing_SinoBF-1.zip/content
+  out=East_Zhejiang_Shaoxing_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Jiangsu_Wuxi_SinoBF-1.zip/content
+  out=East_Jiangsu_Wuxi_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Shandong_Yantai_SinoBF-1.zip/content
+  out=East_Shandong_Yantai_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Fujian_Fuzhou_SinoBF-1.zip/content
+  out=East_Fujian_Fuzhou_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Shandong_Zibo_SinoBF-1.zip/content
+  out=East_Shandong_Zibo_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Northwest_Shaanxi_Tongchuan_SinoBF-1.zip/content
+  out=Northwest_Shaanxi_Tongchuan_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Jiangsu_Suzhou_SinoBF-1.zip/content
+  out=East_Jiangsu_Suzhou_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Shandong_Weifang_SinoBF-1.zip/content
+  out=East_Shandong_Weifang_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/North_Tianjin_SinoBF-1.zip/content
+  out=North_Tianjin_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Southwest_Sichuan_Chengdu_SinoBF-1.zip/content
+  out=Southwest_Sichuan_Chengdu_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Northeast_Liaoning_Shenyang_SinoBF-1.zip/content
+  out=Northeast_Liaoning_Shenyang_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Central_Henan_Zhengzhou_SinoBF-1.zip/content
+  out=Central_Henan_Zhengzhou_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Zhejiang_Jinhua_SinoBF-1.zip/content
+  out=East_Zhejiang_Jinhua_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Central_Henan_Luohe_SinoBF-1.zip/content
+  out=Central_Henan_Luohe_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/South_Hainan_SinoBF-1.zip/content
+  out=South_Hainan_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/North_Shanxi_Taiyuan_SinoBF-1.zip/content
+  out=North_Shanxi_Taiyuan_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Jiangsu_Yangzhou_SinoBF-1.zip/content
+  out=East_Jiangsu_Yangzhou_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Southwest_Guizhou_Zunyi_SinoBF-1.zip/content
+  out=Southwest_Guizhou_Zunyi_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/South_Guangdong_Zhongshan_SinoBF-1.zip/content
+  out=South_Guangdong_Zhongshan_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/North_Hebei_Hengshui_SinoBF-1.zip/content
+  out=North_Hebei_Hengshui_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Jiangxi_Jingdezhen_SinoBF-1.zip/content
+  out=East_Jiangxi_Jingdezhen_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Southwest_Yunnan_Lijiang_SinoBF-1.zip/content
+  out=Southwest_Yunnan_Lijiang_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/North_Shanxi_Yangquan_SinoBF-1.zip/content
+  out=North_Shanxi_Yangquan_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Central_Hubei_SinoBF-1.zip/content
+  out=Central_Hubei_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/South_Guangdong_Foshan_SinoBF-1.zip/content
+  out=South_Guangdong_Foshan_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Anhui_Hefei_SinoBF-1.zip/content
+  out=East_Anhui_Hefei_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/North_NeiMonggol_Hohhot_SinoBF-1.zip/content
+  out=North_NeiMonggol_Hohhot_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Zhejiang_Huzhou_SinoBF-1.zip/content
+  out=East_Zhejiang_Huzhou_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/North_Hebei_Tangshan_SinoBF-1.zip/content
+  out=North_Hebei_Tangshan_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Shanghai_SinoBF-1.zip/content
+  out=East_Shanghai_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Jiangsu_Taizhou_SinoBF-1.zip/content
+  out=East_Jiangsu_Taizhou_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Northeast_Jilin_Jilin_SinoBF-1.zip/content
+  out=Northeast_Jilin_Jilin_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/South_Guangdong_Huizhou_SinoBF-1.zip/content
+  out=South_Guangdong_Huizhou_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/South_Guangdong_Zhanjiang_SinoBF-1.zip/content
+  out=South_Guangdong_Zhanjiang_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Jiangxi_Jiujiang_SinoBF-1.zip/content
+  out=East_Jiangxi_Jiujiang_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Southwest_Chongqing_SinoBF-1.zip/content
+  out=Southwest_Chongqing_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Jiangsu_Changzhou_SinoBF-1.zip/content
+  out=East_Jiangsu_Changzhou_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/North_Hebei_Shijiazhuang_SinoBF-1.zip/content
+  out=North_Hebei_Shijiazhuang_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Central_Henan_Jiaozuo_SinoBF-1.zip/content
+  out=Central_Henan_Jiaozuo_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Jiangsu_Nanjing_SinoBF-1.zip/content
+  out=East_Jiangsu_Nanjing_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Zhejiang_Jiaxing_SinoBF-1.zip/content
+  out=East_Zhejiang_Jiaxing_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/South_Macau_SinoBF-1.zip/content
+  out=South_Macau_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Central_Henan_Puyang_SinoBF-1.zip/content
+  out=Central_Henan_Puyang_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/North_Hebei_Langfang_SinoBF-1.zip/content
+  out=North_Hebei_Langfang_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Zhejiang_Ningbo_SinoBF-1.zip/content
+  out=East_Zhejiang_Ningbo_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Northeast_Liaoning_Anshan_SinoBF-1.zip/content
+  out=Northeast_Liaoning_Anshan_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Northwest_Xizang_Lhasa_SinoBF-1.zip/content
+  out=Northwest_Xizang_Lhasa_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Northwest_Ningxia_Yinchuan_SinoBF-1.zip/content
+  out=Northwest_Ningxia_Yinchuan_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Northwest_Shaanxi_Xian_SinoBF-1.zip/content
+  out=Northwest_Shaanxi_Xian_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Northwest_Gansu_Lanzhou_SinoBF-1.zip/content
+  out=Northwest_Gansu_Lanzhou_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Northwest_Xinjiang_Urumqi_SinoBF-1.zip/content
+  out=Northwest_Xinjiang_Urumqi_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/South_Guangdong_Zhuhai_SinoBF-1.zip/content
+  out=South_Guangdong_Zhuhai_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Southwest_Sichuan_Neijiang_SinoBF-1.zip/content
+  out=Southwest_Sichuan_Neijiang_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/South_Guangxi_Beihai_SinoBF-1.zip/content
+  out=South_Guangxi_Beihai_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/South_Guangxi_Guilin_SinoBF-1.zip/content
+  out=South_Guangxi_Guilin_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Northwest_Qinghai_Xining_SinoBF-1.zip/content
+  out=Northwest_Qinghai_Xining_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Central_Henan_Luoyang_SinoBF-1.zip/content
+  out=Central_Henan_Luoyang_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Northwest_Shaanxi_Xianyang_SinoBF-1.zip/content
+  out=Northwest_Shaanxi_Xianyang_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/North_Shanxi_Yuncheng_SinoBF-1.zip/content
+  out=North_Shanxi_Yuncheng_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Northeast_Liaoning_Dalian_SinoBF-1.zip/content
+  out=Northeast_Liaoning_Dalian_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/South_Guangdong_Yunfu_SinoBF-1.zip/content
+  out=South_Guangdong_Yunfu_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Taiwan_Taipei_SinoBF-1.zip/content
+  out=East_Taiwan_Taipei_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Northwest_Gansu_Jinchang_SinoBF-1.zip/content
+  out=Northwest_Gansu_Jinchang_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Shandong_Jinan_SinoBF-1.zip/content
+  out=East_Shandong_Jinan_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Shandong_Dongying_SinoBF-1.zip/content
+  out=East_Shandong_Dongying_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/South_Guangdong_Shantou_SinoBF-1.zip/content
+  out=South_Guangdong_Shantou_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Southwest_Sichuan_Nanchong_SinoBF-1.zip/content
+  out=Southwest_Sichuan_Nanchong_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Anhui_Bengbu_SinoBF-1.zip/content
+  out=East_Anhui_Bengbu_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/South_Guangdong_Chaozhou_SinoBF-1.zip/content
+  out=South_Guangdong_Chaozhou_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Zhejiang_Wenzhou_SinoBF-1.zip/content
+  out=East_Zhejiang_Wenzhou_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Shandong_Zaozhuang_SinoBF-1.zip/content
+  out=East_Shandong_Zaozhuang_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Fujian_Putian_SinoBF-1.zip/content
+  out=East_Fujian_Putian_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Jiangxi_Xinyu_SinoBF-1.zip/content
+  out=East_Jiangxi_Xinyu_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Jiangsu_Nantong_SinoBF-1.zip/content
+  out=East_Jiangsu_Nantong_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Southwest_Sichuan_Panzhihua_SinoBF-1.zip/content
+  out=Southwest_Sichuan_Panzhihua_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Zhejiang_Hangzhou_SinoBF-1.zip/content
+  out=East_Zhejiang_Hangzhou_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/South_Guangdong_Shenzhen_SinoBF-1.zip/content
+  out=South_Guangdong_Shenzhen_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/East_Shandong_Qingdao_SinoBF-1.zip/content
+  out=East_Shandong_Qingdao_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Northeast_Jilin_Changchun_SinoBF-1.zip/content
+  out=Northeast_Jilin_Changchun_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Southwest_Yunnan_Kunming_SinoBF-1.zip/content
+  out=Southwest_Yunnan_Kunming_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Northeast_Heilongjiang_Harbin_SinoBF-1.zip/content
+  out=Northeast_Heilongjiang_Harbin_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Northeast_Liaoning_Panjin_SinoBF-1.zip/content
+  out=Northeast_Liaoning_Panjin_SinoBF-1.zip
+https://zenodo.org/api/records/18844048/files/Southwest_Guizhou_Guiyang_SinoBF-1.zip/content
+  out=Southwest_Guizhou_Guiyang_SinoBF-1.zip

@@ -1,0 +1,43 @@
+# Data-scaling sweep: 0p5M corpus, single GPU (pin via CUDA_VISIBLE_DEVICES).
+# Identical hyperparameters across the 4 runs; only data.parquet_path differs.
+# 30k steps, batch 768, gather_contrastive off (single GPU). Fresh run_dir.
+
+seed: 42
+accelerator: gpu
+devices: 1
+strategy: auto
+precision: bf16-mixed
+val_check_interval: 1000
+gradient_clip_val: 1.0
+log_every_n_steps: 50
+accumulate_grad_batches: 1
+data:
+  parquet_path: data/pretrain/scaling/corpus_0p5M.parquet
+  wkb_column: geometry
+  batch_size: 768
+  num_workers: 6
+  val_fraction: 0.01
+  seed: 42
+  tokenizer:
+    n_points: 64
+    corner_deg: 30.0
+    use_radius: true
+model:
+  d_in: 4
+  g_in: 6
+  d_model: 256
+  n_heads: 8
+  n_layers: 6
+  d_ff: 1024
+  n_points: 64
+  dropout: 0.1
+  mask_ratio: 0.4
+  lambda_con: 1.0
+  temperature: 0.2
+  proj_dim: 128
+  lr: 0.0009
+  weight_decay: 0.05
+  warmup_steps: 1500
+  max_steps: 30000
+  gather_contrastive: false
+run_dir: runs/ijgis_next/scaling/pretrain_0p5M

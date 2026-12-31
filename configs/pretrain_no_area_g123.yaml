@@ -1,0 +1,48 @@
+# Scale ablation (REAL retrain): keep dimensionless global descriptors but remove log(area).
+# Same architecture as the main run; only tokenizer.global_mode changes to no_area.
+# Runs on GPUs 1,2,3 (GPU 0 reserved for concurrent multi-seed shape-cls job).
+# Global batch = 768 per GPU x 3 GPUs = 2304.
+# Derived from configs/pretrain_4gpu_no_area.yaml; output dir is fresh to avoid clobber.
+
+seed: 42
+run_dir: runs/pretrain_no_area
+accelerator: gpu
+devices: [1, 2, 3]
+strategy: ddp
+precision: bf16-mixed
+val_check_interval: 1000
+gradient_clip_val: 1.0
+log_every_n_steps: 50
+accumulate_grad_batches: 1
+
+data:
+  parquet_path: data/pretrain/corpus.parquet
+  wkb_column: geometry
+  batch_size: 768
+  num_workers: 8
+  val_fraction: 0.01
+  seed: 42
+  tokenizer:
+    n_points: 64
+    corner_deg: 30.0
+    use_radius: true
+    global_mode: no_area
+
+model:
+  d_in: 4
+  g_in: 6
+  d_model: 256
+  n_heads: 8
+  n_layers: 6
+  d_ff: 1024
+  n_points: 64
+  dropout: 0.1
+  mask_ratio: 0.4
+  lambda_con: 1.0
+  temperature: 0.2
+  proj_dim: 128
+  lr: 9.0e-4
+  weight_decay: 0.05
+  warmup_steps: 3000
+  max_steps: 80000
+  gather_contrastive: true

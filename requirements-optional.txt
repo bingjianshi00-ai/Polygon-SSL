@@ -1,0 +1,12 @@
+# Optional data sources and plots. Install after requirements.txt.
+# Alternative PBF reader (instead of the osmium/GDAL shell workflow)
+pyrosm
+fiona
+# Overture and SinoBF downloads
+duckdb
+requests
+# Cross-city and dataset figures
+seaborn
+adjustText
+# The PolygonGNN adapter has separate platform-specific dependencies.
+# See baselines/README.md.

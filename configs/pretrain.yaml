@@ -1,0 +1,39 @@
+# Self-supervised polygon encoder pretraining.
+# ~5M params; batch 1024 on a single 4090: 2M samples x 100 epochs ≈ 1-2 days.
+
+seed: 42
+run_dir: runs/pretrain
+devices: 1
+precision: bf16-mixed
+val_check_interval: 2000
+gradient_clip_val: 1.0
+
+data:
+  parquet_path: data/pretrain/corpus.parquet   # output of scripts/prepare_pretrain_data.py
+  wkb_column: geometry
+  batch_size: 1024
+  num_workers: 8
+  val_fraction: 0.01
+  seed: 42
+  tokenizer:
+    n_points: 64        # ablation: 32 / 128
+    corner_deg: 30.0
+    use_radius: true
+
+model:
+  d_in: 4               # (l, sin θ, cos θ, r); 3 if use_radius=false
+  g_in: 6
+  d_model: 256
+  n_heads: 8
+  n_layers: 6
+  d_ff: 1024
+  n_points: 64          # must match data.tokenizer.n_points
+  dropout: 0.1
+  mask_ratio: 0.4
+  lambda_con: 1.0
+  temperature: 0.2
+  proj_dim: 128
+  lr: 3.0e-4
+  weight_decay: 0.05
+  warmup_steps: 2000
+  max_steps: 200000     # ≈ 100 epochs over 2M samples at batch 1024

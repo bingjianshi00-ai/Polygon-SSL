@@ -1,0 +1,38 @@
+[
+  {
+    "file": "DI-SSL/seed42/epoch=09-step=120100.ckpt",
+    "bytes": 52834163,
+    "sha256": "3762e7abb9885102c961ba88eb32b4f644ce57d86574ff58233ed13843ee0d0a",
+    "source": "https://ndownloader.figshare.com/files/64362411#tf0.1_s0.0_s42/epoch=09-step=120100.ckpt"
+  },
+  {
+    "file": "DI-SSL/seed42/backbone.pt",
+    "bytes": 16522123,
+    "sha256": "9d8aa3424607249007cc4c89e20ec549324a35634d0fd4596810a2dd9ee21550",
+    "source": "DI-SSL/seed42/epoch=09-step=120100.ckpt state_dict backbone.1.* without prefix"
+  },
+  {
+    "file": "PolyMP-DSC/glyph/frac0.8/epoch100.pt",
+    "bytes": 75720,
+    "sha256": "5fd8573a42da43a2df407f9b8959a9e7f07e23d592916e39130108c6198fe45d",
+    "source": "https://raw.githubusercontent.com/zexhuang/PolyMP/1c8613a6c4e778c55a4f63f6dd6ceffca3b7e01d/save/frac0.8/dsc_polymp/ckpt/epoch100"
+  },
+  {
+    "file": "PSRT/pytorch_model.bin",
+    "bytes": 101353515,
+    "sha256": "54afe0f82b14e4368b0782a36eccfac7b2d339da6cc5b98ee44a42675e438c5f",
+    "source": "https://pan.quark.cn/s/383527f6d0b3#PSRT/pytorch_model.bin"
+  },
+  {
+    "file": "PSRT/vocab.txt",
+    "bytes": 58947,
+    "sha256": "b7937dc7520d03626be5f98f400fe887459228cb3ba35a98041f06a345aee01f",
+    "source": "https://pan.quark.cn/s/383527f6d0b3#PSRT/vocab.txt"
+  },
+  {
+    "file": "PSRT/config.json",
+    "bytes": 648,
+    "sha256": "53d644d1167268d0c60d5e1f1389c29037e1ab5a6f437f75b91191b856d42323",
+    "source": "https://pan.quark.cn/s/383527f6d0b3#PSRT/config.json"
+  }
+]

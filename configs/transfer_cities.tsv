@@ -1,0 +1,16 @@
+key	country	city	source_rel_path	west	south	east	north	note
+usa_los_angeles	USA	Los Angeles	north-america/us/california-latest.osm.pbf	-118.67	33.70	-118.15	34.35	low-density grid/sprawl; uses California extract instead of full USA
+usa_san_francisco	USA	San Francisco	north-america/us/california-latest.osm.pbf	-122.55	37.65	-122.30	37.85	compact US city; uses California extract instead of full USA
+japan_tokyo	Japan	Tokyo	asia/japan-latest.osm.pbf	139.55	35.50	139.95	35.90	high-density Asian metropolis
+japan_osaka	Japan	Osaka	asia/japan-latest.osm.pbf	135.35	34.55	135.75	34.85	Kansai urban morphology
+china_shanghai	China	Shanghai	asia/china-latest.osm.pbf	121.00	30.90	121.90	31.50	OSM buildings may be sparse; consider Overture supplement
+china_beijing	China	Beijing	asia/china-latest.osm.pbf	116.10	39.70	116.70	40.20	OSM buildings may be sparse; consider Overture supplement
+china_shenzhen	China	Shenzhen	asia/china-latest.osm.pbf	113.75	22.45	114.40	22.85	OSM buildings may be sparse; consider Overture supplement
+australia_sydney	Australia	Sydney	australia-oceania/australia-latest.osm.pbf	150.75	-34.10	151.35	-33.65	coastal Australian metropolis
+australia_melbourne	Australia	Melbourne	australia-oceania/australia-latest.osm.pbf	144.60	-38.15	145.25	-37.55	grid/suburban Australian morphology
+brazil_sao_paulo	Brazil	Sao Paulo	south-america/brazil-latest.osm.pbf	-46.85	-24.05	-46.35	-23.35	large South American metropolis
+brazil_rio	Brazil	Rio de Janeiro	south-america/brazil-latest.osm.pbf	-43.80	-23.10	-43.05	-22.65	coastal/mountain-constrained urban form
+brazil_brasilia	Brazil	Brasilia	south-america/brazil-latest.osm.pbf	-48.25	-16.10	-47.65	-15.45	planned capital morphology
+egypt_cairo	Egypt	Cairo	africa/egypt-latest.osm.pbf	30.80	29.80	31.70	30.30	dense North African metropolis
+egypt_alexandria	Egypt	Alexandria	africa/egypt-latest.osm.pbf	29.75	30.95	30.20	31.35	Mediterranean linear/coastal city
+singapore	Singapore	Singapore	asia/malaysia-singapore-brunei-latest.osm.pbf	103.60	1.15	104.10	1.50	city-state; compact high-quality urban sample

@@ -1,8 +1,8 @@
-# PolyEmb · 建筑轮廓的自监督表征学习
+# PolygonSSL · 建筑轮廓的自监督表征学习
 
 [English quickstart](docs/quickstart.en.md) · [数据准备](docs/data.md) · [实验指南](docs/experiments.md) · [对照模型](baselines/README.md)
 
-PolyEmb 用多边形外环学习建筑形状表征。默认编码器沿边界采样 64 个点，将每个点的归一化边长、转角正弦与余弦、归一化半径送入带循环相对位置偏置的 Transformer，输出 **256 维向量**。这些向量可用于形状检索、少样本分类和跨城市比较。
+Polygon-SSL 用多边形外环学习建筑形状表征。默认编码器沿边界采样 64 个点，将每个点的归一化边长、转角正弦与余弦、归一化半径送入带循环相对位置偏置的 Transformer，输出 **256 维向量**。这些向量可用于形状检索、少样本分类和跨城市比较。
 
 ## 在 CPU 上试跑
 

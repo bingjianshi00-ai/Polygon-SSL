@@ -21,7 +21,7 @@ from scipy import stats
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from polyemb.data.shape_cls import YanShapeDataset, stratified_split, subsample_per_class
+from polygon_ssl.data.shape_cls import YanShapeDataset, stratified_split, subsample_per_class
 from scripts.eval_classic_shape_baselines import feature_matrix, make_classifier
 
 SEEDS = [42, 43, 44, 45, 46]

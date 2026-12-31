@@ -25,9 +25,9 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 from sklearn.svm import SVC
 
-from polyemb.data.shape_cls import YanShapeDataset, stratified_split, subsample_per_class
-from polyemb.tokenizer.features import global_descriptors
-from polyemb.tokenizer.resample import prepare_ring, turning_angles
+from polygon_ssl.data.shape_cls import YanShapeDataset, stratified_split, subsample_per_class
+from polygon_ssl.tokenizer.features import global_descriptors
+from polygon_ssl.tokenizer.resample import prepare_ring, turning_angles
 
 _EPS = 1e-12
 

@@ -18,7 +18,7 @@ import pandas as pd
 import pyarrow.parquet as pq
 import yaml
 
-from polyemb.data.pretrain_dataset import PolygonViewAugment
+from polygon_ssl.data.pretrain_dataset import PolygonViewAugment
 from scripts._ablation_utils import ROOT, SEEDS
 from scripts._local_geometry import TOKENIZER
 from scripts._position_eval import completed, prepare_yan, save_json, summarize

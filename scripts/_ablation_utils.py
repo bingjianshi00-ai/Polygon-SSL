@@ -49,7 +49,7 @@ def world_size(cfg):
 
 def semantic_config(cfg):
     """Compare training conditions, allowing output names and save cadence to differ."""
-    from polyemb.tokenizer.tokenizer import TokenizerConfig
+    from polygon_ssl.tokenizer.tokenizer import TokenizerConfig
     cfg = copy.deepcopy(cfg)
     for name in ("run_dir", "experiment", "stop_after_steps", "checkpoint_steps"):
         cfg.pop(name, None)
@@ -68,7 +68,7 @@ def semantic_config(cfg):
 def verify_checkpoint(path, cfg, protocol_hash, step, allowed_sources=None):
     """Validate saved training conditions, not just the checkpoint filename."""
     import torch
-    from polyemb.tokenizer.tokenizer import TokenizerConfig
+    from polygon_ssl.tokenizer.tokenizer import TokenizerConfig
     saved = torch.load(path, map_location="cpu", weights_only=False)
     if saved.get("global_step") != step:
         raise ValueError(f"Wrong training step: {path}")
@@ -102,7 +102,7 @@ def verify_checkpoint(path, cfg, protocol_hash, step, allowed_sources=None):
 
 
 def evaluation_source_hash():
-    paths = list((ROOT / "polyemb").rglob("*.py"))
+    paths = list((ROOT / "polygon_ssl").rglob("*.py"))
     paths += [ROOT / "scripts" / name for name in (
         "eval_sensitivity.py", "eval_transfer_invariance.py", "viz_reconstruction.py",
         "_sensitivity_utils.py", "_sensitivity_training.py")]

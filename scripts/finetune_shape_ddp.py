@@ -21,8 +21,8 @@ import torch.nn.functional as F
 from torch.nn.parallel import DistributedDataParallel
 from torch.utils.data import DataLoader, DistributedSampler, Subset
 
-from polyemb.data.shape_cls import YanShapeDataset, SHAPE_CLASSES, subsample_per_class
-from polyemb.lightning_modules.classify import PolygonClassifierModule
+from polygon_ssl.data.shape_cls import YanShapeDataset, SHAPE_CLASSES, subsample_per_class
+from polygon_ssl.lightning_modules.classify import PolygonClassifierModule
 from scripts._sensitivity_utils import classification_metrics, read_json, tokenizer_config, validate_split, write_json
 
 

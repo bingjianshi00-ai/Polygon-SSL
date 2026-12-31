@@ -19,8 +19,8 @@ import torch
 import yaml
 from pytorch_lightning.callbacks import LearningRateMonitor, ModelCheckpoint
 
-from polyemb.data.datamodule import PretrainDataModule
-from polyemb.lightning_modules.pretrain import PolygonPretrainModule
+from polygon_ssl.data.datamodule import PretrainDataModule
+from polygon_ssl.lightning_modules.pretrain import PolygonPretrainModule
 
 
 def main() -> None:

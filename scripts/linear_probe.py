@@ -28,9 +28,9 @@ import pytorch_lightning as pl
 import torch
 from pytorch_lightning.callbacks import ModelCheckpoint
 
-from polyemb.data.datamodule import ShapeClsDataModule
-from polyemb.data.shape_cls import SHAPE_CLASSES
-from polyemb.lightning_modules.classify import PolygonClassifierModule
+from polygon_ssl.data.datamodule import ShapeClsDataModule
+from polygon_ssl.data.shape_cls import SHAPE_CLASSES
+from polygon_ssl.lightning_modules.classify import PolygonClassifierModule
 from scripts._sensitivity_utils import tokenizer_config, classification_metrics
 
 

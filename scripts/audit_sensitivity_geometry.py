@@ -14,8 +14,8 @@ import pandas as pd
 import shapely
 from shapely.geometry import Polygon
 
-from polyemb.tokenizer.features import boundary_tokens
-from polyemb.tokenizer.resample import corner_preserving_resample, prepare_ring, turning_angles
+from polygon_ssl.tokenizer.features import boundary_tokens
+from polygon_ssl.tokenizer.resample import corner_preserving_resample, prepare_ring, turning_angles
 from scripts._sensitivity_training import verify_protocol
 from scripts._sensitivity_utils import complexity, file_sha256, read_json
 from scripts.eval_transfer_invariance import transform_polygon

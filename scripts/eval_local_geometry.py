@@ -20,7 +20,7 @@ import torch
 import torch.nn.functional as F
 import yaml
 
-from polyemb.tokenizer.resample import prepare_ring
+from polygon_ssl.tokenizer.resample import prepare_ring
 from scripts._ablation_utils import ROOT, SEEDS, VARIANTS, load_plan
 from scripts._local_geometry import (
     CORNER, IGNORE, INTERIOR, OFFSETS, SEAM, SPIKE, TOKENIZER, WALL,
@@ -84,7 +84,7 @@ def verified_inputs(tasks, seeds):
 
 
 def load_model(row, device):
-    from polyemb.lightning_modules.pretrain import PolygonPretrainModule
+    from polygon_ssl.lightning_modules.pretrain import PolygonPretrainModule
 
     saved = torch.load(row["checkpoint"], map_location="cpu", weights_only=False)
     model = PolygonPretrainModule(**saved["sensitivity_config"]["model"])
@@ -146,7 +146,7 @@ def make_spikes(root, corpus, size, seed, out):
 
 def yan_pool(plan):
     """Return the verified Yan dataset and the ordered Table 6 retrieval IDs."""
-    from polyemb.data.shape_cls import YanShapeDataset
+    from polygon_ssl.data.shape_cls import YanShapeDataset
 
     ds = YanShapeDataset(plan["data"], TOKENIZER.config)
     if (object_hash(geometry_ids(ds.geoms)) != plan["geometry_ids_hash"]
@@ -340,9 +340,9 @@ def run(args, out, device):
                 torch_version=torch.__version__, numpy_version=np.__version__,
                 sources={str(p): file_sha256(p) for p in (
                     "scripts/eval_local_geometry.py", "scripts/_local_geometry.py",
-                    "polyemb/tokenizer/features.py", "polyemb/tokenizer/resample.py",
-                    "polyemb/models/encoder.py", "polyemb/models/cyclic_transformer.py",
-                    "polyemb/models/heads.py")})
+                    "polygon_ssl/tokenizer/features.py", "polygon_ssl/tokenizer/resample.py",
+                    "polygon_ssl/models/encoder.py", "polygon_ssl/models/cyclic_transformer.py",
+                    "polygon_ssl/models/heads.py")})
     write_json(out / "run.json", meta)
     if "spike" in tasks:
         x, y = make_spikes(root, protocol["corpus"], 100 if args.smoke else 2000,

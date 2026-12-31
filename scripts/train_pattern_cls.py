@@ -26,8 +26,8 @@ import torch
 import torch.nn.functional as F
 from torch.utils.data import DataLoader, Subset
 
-from polyemb.lightning_modules.classify import load_pretrained_encoder
-from polyemb.tasks.pattern_gnn import BuildingGroupDataset, GroupPatternGNN, collate_groups
+from polygon_ssl.lightning_modules.classify import load_pretrained_encoder
+from polygon_ssl.tasks.pattern_gnn import BuildingGroupDataset, GroupPatternGNN, collate_groups
 
 
 def main() -> None:

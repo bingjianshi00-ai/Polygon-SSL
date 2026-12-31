@@ -45,7 +45,7 @@ from torch_geometric.nn.pool import global_add_pool
 import util  # noqa: E402  (authors' util: triplets, get_angle)
 from model_new import Smodel  # noqa: E402  (authors' model)
 
-from polyemb.data.shape_cls import YanShapeDataset, stratified_split, subsample_per_class  # noqa: E402
+from polygon_ssl.data.shape_cls import YanShapeDataset, stratified_split, subsample_per_class  # noqa: E402
 
 
 # --------- visibility graph (authors' crossing primitive, verbatim) ---------

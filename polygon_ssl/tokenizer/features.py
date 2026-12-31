@@ -16,7 +16,7 @@ from __future__ import annotations
 import numpy as np
 from shapely.geometry import Polygon
 
-from polyemb.tokenizer.resample import turning_angles
+from polygon_ssl.tokenizer.resample import turning_angles
 
 _EPS = 1e-12
 

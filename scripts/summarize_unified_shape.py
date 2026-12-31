@@ -12,7 +12,7 @@ from scripts.run_unified_shape import city_plan, complete
 from scripts.eval_city_transfer import KINDS, city_metrics
 from scripts._local_geometry import paired_interval
 from scripts._sensitivity_utils import object_hash, read_json, write_json
-from polyemb.data.shape_cls import SHAPE_CLASSES, subsample_per_class
+from polygon_ssl.data.shape_cls import SHAPE_CLASSES, subsample_per_class
 
 
 def checked_samples(root, cfg):

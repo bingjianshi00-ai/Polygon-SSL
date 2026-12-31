@@ -18,8 +18,8 @@ from shapely import affinity
 from shapely.geometry import Polygon
 from tqdm.auto import tqdm
 
-from polyemb.lightning_modules.classify import load_pretrained_encoder
-from polyemb.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
+from polygon_ssl.lightning_modules.classify import load_pretrained_encoder
+from polygon_ssl.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
 from scripts._sensitivity_utils import tokenizer_config, identity_scores
 
 

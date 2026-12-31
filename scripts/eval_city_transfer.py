@@ -20,8 +20,8 @@ from shapely.geometry import Polygon
 import torch
 import torch.nn.functional as F
 
-from polyemb.tokenizer import TokenizerConfig, boundary_tokens, global_descriptors
-from polyemb.tokenizer.resample import prepare_ring
+from polygon_ssl.tokenizer import TokenizerConfig, boundary_tokens, global_descriptors
+from polygon_ssl.tokenizer.resample import prepare_ring
 from scripts._ablation_utils import ROOT, SEEDS
 from scripts._local_geometry import TOKENIZER, paired_interval
 from scripts._sensitivity_utils import file_sha256, identity_scores, tokenizer_config, write_json
@@ -99,7 +99,7 @@ def features(geoms):
 
 
 def load_encoders(selected, device):
-    from polyemb.lightning_modules.classify import load_pretrained_encoder
+    from polygon_ssl.lightning_modules.classify import load_pretrained_encoder
 
     models, records = {}, []
     for mode, (path, cfg, expected) in LEGACY.items():
@@ -319,8 +319,8 @@ def run(args, out):
           f"{(plan.interiors > 0).sum()} footprints with courtyards", flush=True)
     sources = ["scripts/eval_city_transfer.py", "scripts/eval_local_geometry.py", "scripts/_local_geometry.py",
                "scripts/eval_classic_shape_baselines.py", "scripts/_sensitivity_utils.py",
-               "polyemb/tokenizer/features.py", "polyemb/tokenizer/resample.py", "polyemb/models/encoder.py",
-               "polyemb/models/cyclic_transformer.py", "polyemb/lightning_modules/classify.py"]
+               "polygon_ssl/tokenizer/features.py", "polygon_ssl/tokenizer/resample.py", "polygon_ssl/models/encoder.py",
+               "polygon_ssl/models/cyclic_transformer.py", "polygon_ssl/lightning_modules/classify.py"]
     write_json(out / "run.json", dict(smoke=args.smoke, check_only=args.check_only, device=args.device,
                threads=args.threads, batch_size=args.batch_size, checkpoints=records, transfer=data,
                sampling_seed=42, n=len(plan), cities=plan.city.nunique(), transforms=KINDS, gamma=GAMMAS,

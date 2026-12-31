@@ -27,7 +27,7 @@ from scripts._sensitivity_utils import file_sha256, geometry_ids, write_json
 from scripts.eval_city_transfer import LEGACY
 from scripts.eval_classic_shape_baselines import feature_matrix, make_classifier
 from scripts.eval_glyph_transfer import embed_ssl, MODELS
-from polyemb.data.shape_cls import stratified_split, subsample_per_class
+from polygon_ssl.data.shape_cls import stratified_split, subsample_per_class
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = Path("data/downstream/glyph_shapes/glyph_corpus.parquet")
@@ -221,8 +221,8 @@ def run(args, out):
     np.savez_compressed(out / "splits.npz", **splits)
     print(f"{len(df)} rows | {len(set(groups))} distinct contours | {df.font.nunique()} font names")
     src = ["scripts/eval_glyph_probes.py", "scripts/eval_glyph_transfer.py", "scripts/eval_city_transfer.py",
-           "scripts/eval_classic_shape_baselines.py", "polyemb/data/shape_cls.py",
-           "polyemb/tokenizer/features.py", "polyemb/tokenizer/resample.py", "polyemb/models/encoder.py"]
+           "scripts/eval_classic_shape_baselines.py", "polygon_ssl/data/shape_cls.py",
+           "polygon_ssl/tokenizer/features.py", "polygon_ssl/tokenizer/resample.py", "polygon_ssl/models/encoder.py"]
     write_json(out / "run.json", dict(data=str(DATA), sha256=DATA_SHA, checkpoints=checkpoints, seeds=seeds,
                grid=GRID, gamma="multiple of scale", inner_cv=3, budgets=BUDGETS, device=args.device,
                smoke=args.smoke, check_only=args.check_only, threads=args.threads, batch_size=args.batch_size,

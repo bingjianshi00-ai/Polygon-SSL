@@ -58,8 +58,8 @@ def test_tokenizer_metadata():
 
 
 def test_mask_zero_and_empty_loss():
-    from polyemb.lightning_modules.pretrain import PolygonPretrainModule
-    from polyemb.models.heads import masked_reconstruction_loss
+    from polygon_ssl.lightning_modules.pretrain import PolygonPretrainModule
+    from polygon_ssl.models.heads import masked_reconstruction_loss
     module = PolygonPretrainModule(n_points=16, d_model=16, n_heads=2, n_layers=1, d_ff=32, mask_ratio=0)
     assert not module._random_mask(2, torch.device("cpu")).any()
     x = torch.empty(0, 3, requires_grad=True)
@@ -84,7 +84,7 @@ def test_sharding_resume_and_split():
 @pytest.fixture
 def protocol(tmp_path):
     import geopandas as gpd
-    from polyemb.data.shape_cls import SHAPE_CLASSES
+    from polygon_ssl.data.shape_cls import SHAPE_CLASSES
     def polygon(i):
         angle = np.linspace(0, 2*np.pi, 7, endpoint=False)
         r = np.array([1, .8, 1.1, .7, 1.2, .9, 1.0]) + i * .002
@@ -146,7 +146,7 @@ def test_training_resume_matches_uninterrupted(protocol, tmp_path):
     assert saved["hyper_parameters"]["tokenizer_config"]["global_mode"] == "none"
     assert saved["hyper_parameters"]["max_steps"] == 6
     # Standard original-class loader remains compatible with new checkpoints.
-    from polyemb.lightning_modules.pretrain import PolygonPretrainModule
+    from polygon_ssl.lightning_modules.pretrain import PolygonPretrainModule
     loaded = PolygonPretrainModule.load_from_checkpoint(str(ckpt), weights_only=False)
     assert loaded.hparams.n_points == 16
 

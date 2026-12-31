@@ -24,8 +24,8 @@ from sklearn.preprocessing import StandardScaler
 from threadpoolctl import threadpool_limits
 import torch
 
-from polyemb.tokenizer import boundary_tokens
-from polyemb.tokenizer.resample import prepare_ring
+from polygon_ssl.tokenizer import boundary_tokens
+from polygon_ssl.tokenizer.resample import prepare_ring
 from scripts._local_geometry import TOKENIZER, sampled_ring
 from scripts._sensitivity_utils import file_sha256, read_json, tokenizer_config, write_json
 from scripts.capitals._capital_inputs import (
@@ -59,7 +59,7 @@ def stable_tokens(geom):
 
 
 def load_encoder(device):
-    from polyemb.lightning_modules.classify import load_pretrained_encoder
+    from polygon_ssl.lightning_modules.classify import load_pretrained_encoder
 
     encoder, hp = load_pretrained_encoder(CHECKPOINT)
     if tokenizer_config(hp, CONFIG, "none") != TOKENIZER.config:
@@ -273,9 +273,9 @@ def manifest(args, mode):
         "scripts/capitals/eval_capital_transfer.py", "scripts/capitals/_capital_inputs.py",
         "scripts/capitals/capitals_repr_comparison.py", "scripts/_local_geometry.py",
         "scripts/eval_city_transfer.py", "scripts/eval_classic_shape_baselines.py",
-        "scripts/_sensitivity_utils.py", "polyemb/lightning_modules/classify.py",
-        "polyemb/models/encoder.py", "polyemb/models/cyclic_transformer.py",
-        "polyemb/tokenizer/tokenizer.py", "polyemb/tokenizer/resample.py", "polyemb/tokenizer/features.py",
+        "scripts/_sensitivity_utils.py", "polygon_ssl/lightning_modules/classify.py",
+        "polygon_ssl/models/encoder.py", "polygon_ssl/models/cyclic_transformer.py",
+        "polygon_ssl/tokenizer/tokenizer.py", "polygon_ssl/tokenizer/resample.py", "polygon_ssl/tokenizer/features.py",
     ]
     return dict(mode=mode, device=args.device, batch_size=args.batch_size, threads=args.threads,
                 checkpoint=CHECKPOINT, radius="centered, as in Table 4", k=K, seed=SEED,

@@ -7,8 +7,8 @@ from dataclasses import dataclass
 import numpy as np
 from shapely.geometry import Polygon
 
-from polyemb.tokenizer.features import boundary_tokens, global_descriptors
-from polyemb.tokenizer.resample import corner_preserving_resample, equal_arclength_resample, prepare_ring
+from polygon_ssl.tokenizer.features import boundary_tokens, global_descriptors
+from polygon_ssl.tokenizer.resample import corner_preserving_resample, equal_arclength_resample, prepare_ring
 
 
 @dataclass

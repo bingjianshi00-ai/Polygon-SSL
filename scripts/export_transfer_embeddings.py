@@ -15,8 +15,8 @@ import shapely
 import torch
 from tqdm.auto import tqdm
 
-from polyemb.lightning_modules.classify import load_pretrained_encoder
-from polyemb.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
+from polygon_ssl.lightning_modules.classify import load_pretrained_encoder
+from polygon_ssl.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
 
 
 def choose_rows(df: pd.DataFrame, max_per_city: int | None, seed: int) -> pd.DataFrame:

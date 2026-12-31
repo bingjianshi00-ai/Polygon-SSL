@@ -37,7 +37,7 @@ def read_json(path):
 
 def training_provenance():
     root = Path(__file__).resolve().parents[1]
-    paths = list((root / "polyemb").rglob("*.py"))
+    paths = list((root / "polygon_ssl").rglob("*.py"))
     paths += [root / "scripts" / name for name in
               ("pretrain.py", "_sensitivity_utils.py", "_sensitivity_training.py")]
     hashes = {p.relative_to(root).as_posix(): file_sha256(p) for p in sorted(paths)}
@@ -71,7 +71,7 @@ def core_grid():
 
 def tokenizer_config(hp, config_path=None, global_mode=None, allow_override=False):
     """New checkpoints carry tokenizer_config; old ones accept an explicit YAML."""
-    from polyemb.tokenizer.tokenizer import TokenizerConfig
+    from polygon_ssl.tokenizer.tokenizer import TokenizerConfig
     saved = hp.get("tokenizer_config")
     if config_path:
         import yaml
@@ -146,7 +146,7 @@ def geometry_ids(geoms):
 
 
 def complexity(geom):
-    from polyemb.tokenizer.resample import prepare_ring, turning_angles
+    from polygon_ssl.tokenizer.resample import prepare_ring, turning_angles
     ring = prepare_ring(np.asarray(geom.exterior.coords)[:, :2])
     angles = turning_angles(ring)
     k = int((np.abs(angles) >= np.deg2rad(30)).sum())

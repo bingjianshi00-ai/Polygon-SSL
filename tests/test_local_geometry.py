@@ -6,8 +6,8 @@ import pandas as pd
 import pytest
 import torch
 
-from polyemb.models import PolygonEncoder, ReconstructionHead
-from polyemb.tokenizer import turning_angles
+from polygon_ssl.models import PolygonEncoder, ReconstructionHead
+from polygon_ssl.tokenizer import turning_angles
 from scripts._local_geometry import (
     CORNER, IGNORE, INTERIOR, N, SEAM, SPIKE, WALL, angular_error, candidate_masks,
     inject_spikes, match_vertices, paired_interval, place_corner, sampled_ring,

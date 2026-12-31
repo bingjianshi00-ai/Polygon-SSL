@@ -15,8 +15,8 @@ import torch
 import torch.nn.functional as F
 from torch.optim.lr_scheduler import LambdaLR
 
-from polyemb.models.encoder import PolygonEncoder
-from polyemb.models.heads import (
+from polygon_ssl.models.encoder import PolygonEncoder
+from polygon_ssl.models.heads import (
     ProjectionHead,
     ReconstructionHead,
     info_nce,

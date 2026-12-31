@@ -3,9 +3,9 @@ from pathlib import Path
 
 import numpy as np
 
-from polyemb.data.shape_cls import YanShapeDataset
-from polyemb.lightning_modules.classify import load_pretrained_encoder
-from polyemb.tokenizer import TokenizerConfig
+from polygon_ssl.data.shape_cls import YanShapeDataset
+from polygon_ssl.lightning_modules.classify import load_pretrained_encoder
+from polygon_ssl.tokenizer import TokenizerConfig
 
 ROOT = Path(__file__).resolve().parents[1]
 RUN = ROOT / "runs/ablation_none80_finetune_v1"

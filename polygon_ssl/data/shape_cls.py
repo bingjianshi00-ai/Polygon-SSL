@@ -17,7 +17,7 @@ import numpy as np
 import torch
 from torch.utils.data import Dataset
 
-from polyemb.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
+from polygon_ssl.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
 
 SHAPE_CLASSES = list("EFHILOTUYZ")
 _CLASS_TO_IDX = {c: i for i, c in enumerate(SHAPE_CLASSES)}

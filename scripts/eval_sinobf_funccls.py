@@ -29,8 +29,8 @@ from sklearn.preprocessing import StandardScaler
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from polyemb.lightning_modules.classify import load_pretrained_encoder
-from polyemb.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
+from polygon_ssl.lightning_modules.classify import load_pretrained_encoder
+from polygon_ssl.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
 from scripts.eval_classic_shape_baselines import fourier_descriptor, geom_stats, turning_stats
 
 MODELS = {

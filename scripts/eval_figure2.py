@@ -17,7 +17,7 @@ import shapely
 import torch
 import yaml
 
-from polyemb.tokenizer import boundary_tokens
+from polygon_ssl.tokenizer import boundary_tokens
 from scripts._ablation_utils import ROOT, SEEDS
 from scripts._local_geometry import N, angle_deg, angular_error, sampled_ring
 from scripts._sensitivity_utils import file_sha256, mask_count, write_json
@@ -201,8 +201,8 @@ def main():
                mask_repeats=masks.shape[1], masked=int(masks[0, 0].sum()), global_mode="none",
                torch_version=torch.__version__, numpy_version=np.__version__,
                sources={p: file_sha256(p) for p in ["scripts/eval_figure2.py", "scripts/viz_reconstruction.py",
-                   "scripts/eval_local_geometry.py", "scripts/_local_geometry.py", "polyemb/tokenizer/features.py",
-                   "polyemb/tokenizer/resample.py", "polyemb/models/encoder.py"]}))
+                   "scripts/eval_local_geometry.py", "scripts/_local_geometry.py", "polygon_ssl/tokenizer/features.py",
+                   "polygon_ssl/tokenizer/resample.py", "polygon_ssl/models/encoder.py"]}))
     means = []
     for row in models:
         seed = row["pretrain_seed"]

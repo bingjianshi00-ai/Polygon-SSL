@@ -16,8 +16,8 @@ from shapely.geometry import LineString, Point, Polygon
 import torch
 import torch.nn.functional as F
 
-from polyemb.tokenizer import PolygonTokenizer, TokenizerConfig
-from polyemb.tokenizer.resample import prepare_ring
+from polygon_ssl.tokenizer import PolygonTokenizer, TokenizerConfig
+from polygon_ssl.tokenizer.resample import prepare_ring
 from scripts._ablation_utils import ROOT, SEEDS, VARIANTS
 from scripts._local_geometry import N, TOKENIZER, angle_deg, angular_error, paired_interval, sampled_ring
 from scripts._sensitivity_utils import file_sha256, object_hash, write_json
@@ -296,9 +296,9 @@ def run(args, out, device):
     root, _, plan, selected = verified_inputs(["occlusion"], args.seeds)
     sources = ["scripts/eval_occlusion.py", "scripts/eval_local_geometry.py", "scripts/_local_geometry.py",
                "scripts/eval_classic_shape_baselines.py", "scripts/_sensitivity_utils.py",
-               "scripts/_ablation_utils.py", "polyemb/data/shape_cls.py", "polyemb/lightning_modules/pretrain.py",
-               "polyemb/tokenizer/tokenizer.py", "polyemb/tokenizer/features.py", "polyemb/tokenizer/resample.py",
-               "polyemb/models/encoder.py", "polyemb/models/cyclic_transformer.py", "polyemb/models/heads.py"]
+               "scripts/_ablation_utils.py", "polygon_ssl/data/shape_cls.py", "polygon_ssl/lightning_modules/pretrain.py",
+               "polygon_ssl/tokenizer/tokenizer.py", "polygon_ssl/tokenizer/features.py", "polygon_ssl/tokenizer/resample.py",
+               "polygon_ssl/models/encoder.py", "polygon_ssl/models/cyclic_transformer.py", "polygon_ssl/models/heads.py"]
     write_json(out / "run.json", dict(
         smoke=args.smoke, check_only=args.check_only, device=str(device), threads=args.threads,
         batch_size=args.batch_size, seeds=args.seeds, occlusion_seed=args.occlusion_seed,

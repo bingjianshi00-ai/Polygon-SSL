@@ -23,7 +23,7 @@ our exact split so the numbers are directly comparable):
 
 Same protocol as scripts/suites/run_shape_cls_multiseed.sh: 100 epochs, batch 256,
 Adam lr 1e-3, per-class label budgets {5,10,50,all}, seeds {42..46}, identical
-stratified split (polyemb.data.shape_cls.stratified_split).
+stratified split (polygon_ssl.data.shape_cls.stratified_split).
 """
 
 from __future__ import annotations
@@ -39,7 +39,7 @@ import torch.nn as nn
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from polyemb.data.shape_cls import (
+from polygon_ssl.data.shape_cls import (
     SHAPE_CLASSES,
     YanShapeDataset,
     stratified_split,

@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from polyemb.tokenizer.resample import prepare_ring
+from polygon_ssl.tokenizer.resample import prepare_ring
 from scripts._local_geometry import N, sampled_ring, seam_example
 from scripts._sensitivity_utils import file_sha256, read_json, write_json
 from scripts.eval_city_transfer import embedding, score_pair, unit_rows

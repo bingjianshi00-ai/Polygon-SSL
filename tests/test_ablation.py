@@ -15,12 +15,12 @@ import pytest
 import torch
 from shapely.geometry import LineString, Point, Polygon
 
-from polyemb.lightning_modules.pretrain import PolygonPretrainModule
-from polyemb.models.cyclic_transformer import CyclicRelativeBias
-from polyemb.models.encoder import PolygonEncoder
-from polyemb.tokenizer.features import boundary_tokens, global_descriptors
-from polyemb.tokenizer.resample import corner_preserving_resample, equal_arclength_resample
-from polyemb.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
+from polygon_ssl.lightning_modules.pretrain import PolygonPretrainModule
+from polygon_ssl.models.cyclic_transformer import CyclicRelativeBias
+from polygon_ssl.models.encoder import PolygonEncoder
+from polygon_ssl.tokenizer.features import boundary_tokens, global_descriptors
+from polygon_ssl.tokenizer.resample import corner_preserving_resample, equal_arclength_resample
+from polygon_ssl.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
 from scripts._ablation_utils import VARIANTS, load_plan, semantic_config, verify_checkpoint
 from scripts._sensitivity_utils import file_sha256
 from scripts.summarize_ablation import aggregate, metrics_for_run
@@ -60,7 +60,7 @@ def test_loss_switch_gradients(variant):
 
 
 def test_default_loss_matches_original_formula():
-    from polyemb.models.heads import info_nce, masked_reconstruction_loss
+    from polygon_ssl.models.heads import info_nce, masked_reconstruction_loss
     module = module_for("full")
     batch = {"tokens_a": torch.randn(4, 16, 4), "tokens_b": torch.randn(4, 16, 4),
              "global_a": torch.randn(4, 6), "global_b": torch.randn(4, 6)}
@@ -124,7 +124,7 @@ def test_resampling_uniform_spacing_and_legacy_default():
 
 @pytest.mark.parametrize("variant", ["contrast_masked", "contrast_clean", "recon_only", "linear_bias", "uniform_sample"])
 def test_checkpoint_roundtrip_and_evaluation(protocol, tmp_path, variant):
-    from polyemb.lightning_modules.classify import load_pretrained_encoder
+    from polygon_ssl.lightning_modules.classify import load_pretrained_encoder
     root, corpus = protocol
     cfg = tiny_config(root, corpus, tmp_path / variant)
     cfg["model"].update({k: v for k, v in VARIANTS[variant].items() if k != "resample_mode"})

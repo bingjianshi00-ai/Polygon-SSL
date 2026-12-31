@@ -19,10 +19,10 @@ import torch
 from sklearn.metrics import f1_score
 from torch.utils.data import DataLoader, TensorDataset
 
-from polyemb.data.shape_cls import YanShapeDataset
-from polyemb.lightning_modules.classify import load_pretrained_encoder
-from polyemb.lightning_modules.pretrain import PolygonPretrainModule
-from polyemb.tokenizer.tokenizer import PolygonTokenizer
+from polygon_ssl.data.shape_cls import YanShapeDataset
+from polygon_ssl.lightning_modules.classify import load_pretrained_encoder
+from polygon_ssl.lightning_modules.pretrain import PolygonPretrainModule
+from polygon_ssl.tokenizer.tokenizer import PolygonTokenizer
 from scripts._sensitivity_training import verify_protocol
 from scripts._sensitivity_utils import (class_ap, classification_metrics, complexity, file_sha256,
                                         geometry_ids, identity_scores, mask_count, object_hash,
@@ -218,7 +218,7 @@ def evaluate_token_roll(encoder, tok, protocol, root, args):
 def evaluate_reconstruction(module, tok, protocol, root, args):
     from scripts.viz_reconstruction import integrate, rigid_align
     from shapely.geometry import LineString, Polygon
-    from polyemb.tokenizer.resample import prepare_ring, turning_angles
+    from polygon_ssl.tokenizer.resample import prepare_ring, turning_angles
     ids = np.load(root / "reconstruction_ids.npy").astype(np.int64)
     holdout = np.load(root / "pretrain_split.npz")["val"]
     if not np.isin(ids, holdout).all():

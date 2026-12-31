@@ -12,9 +12,9 @@ import torch
 from torch import nn
 from torch.utils.data import Dataset
 
-from polyemb.data.pretrain_dataset import PolygonViewAugment
-from polyemb.models.cyclic_transformer import CyclicRelativeBias
-from polyemb.tokenizer.resample import prepare_ring, signed_area
+from polygon_ssl.data.pretrain_dataset import PolygonViewAugment
+from polygon_ssl.models.cyclic_transformer import CyclicRelativeBias
+from polygon_ssl.tokenizer.resample import prepare_ring, signed_area
 from scripts._local_geometry import TOKENIZER, sampled_ring
 from scripts._sensitivity_training import SweepCheckpoint, SweepDataModule, SweepPretrainModule
 from scripts._sensitivity_utils import file_sha256, read_json

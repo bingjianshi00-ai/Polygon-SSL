@@ -25,7 +25,7 @@ from scripts._local_geometry import paired_interval, sampled_ring
 from scripts._sensitivity_utils import class_ap, file_sha256, object_hash, read_json, write_json
 from scripts.eval_classic_shape_baselines import make_classifier
 from scripts.eval_city_transfer import KINDS, city_metrics, score_pair, transformed, unit_rows
-from polyemb.tokenizer.resample import prepare_ring
+from polygon_ssl.tokenizer.resample import prepare_ring
 
 
 def ensure_file(path, payload):

@@ -7,9 +7,9 @@ import pytorch_lightning as pl
 import torch
 from torch.utils.data import DataLoader, Subset, random_split
 
-from polyemb.data.pretrain_dataset import PretrainPolygonDataset
-from polyemb.data.shape_cls import YanShapeDataset, stratified_split, subsample_per_class
-from polyemb.tokenizer.tokenizer import TokenizerConfig
+from polygon_ssl.data.pretrain_dataset import PretrainPolygonDataset
+from polygon_ssl.data.shape_cls import YanShapeDataset, stratified_split, subsample_per_class
+from polygon_ssl.tokenizer.tokenizer import TokenizerConfig
 
 
 class PretrainDataModule(pl.LightningDataModule):

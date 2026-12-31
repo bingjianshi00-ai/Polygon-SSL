@@ -66,7 +66,7 @@ def load_inputs(n):
 def make_network(name, checkpoint):
     from scripts.eval_deep_baselines import CNN1D, GCN
     if name == "polygon_ssl":
-        from polyemb.lightning_modules.classify import load_pretrained_encoder
+        from polygon_ssl.lightning_modules.classify import load_pretrained_encoder
         enc, _ = load_pretrained_encoder(checkpoint)
         return enc, nn.Linear(enc.d_model, 10)
     if name == "polygongnn":
@@ -281,8 +281,8 @@ def run(args, out):
     sources = ["scripts/eval_matched_cost.py", "scripts/eval_polygongnn.py",
                "scripts/eval_deep_baselines.py", "scripts/eval_classic_shape_baselines.py",
                "scripts/_local_geometry.py", "scripts/eval_local_geometry.py", "scripts/eval_city_transfer.py",
-               "baselines/PolyGNN/model_new.py", "baselines/PolyGNN/util.py", "polyemb/tokenizer/features.py",
-               "polyemb/tokenizer/resample.py", "polyemb/models/encoder.py", "polyemb/models/cyclic_transformer.py"]
+               "baselines/PolyGNN/model_new.py", "baselines/PolyGNN/util.py", "polygon_ssl/tokenizer/features.py",
+               "polygon_ssl/tokenizer/resample.py", "polygon_ssl/models/encoder.py", "polygon_ssl/models/cyclic_transformer.py"]
     versions = {p: version(p) for p in ("torch", "torchvision", "torch-geometric", "torch-scatter",
                                        "torch-sparse", "shapely", "numpy", "pandas")}
     write_json(out / "run.json", dict(**meta, sample_seed=SEED, n=n, devices=args.devices,

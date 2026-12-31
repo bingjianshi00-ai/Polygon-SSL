@@ -16,7 +16,7 @@ DEFAULT_MANIFEST = "configs/ablation_none80_finetune_v1/manifest.json"
 
 
 def evaluation_sources():
-    paths = list((ROOT / "polyemb").rglob("*.py"))
+    paths = list((ROOT / "polygon_ssl").rglob("*.py"))
     paths += [ROOT / "scripts" / name for name in (
         "linear_probe.py", "eval_retrieval.py", "_sensitivity_utils.py", "_ablation_utils.py",
         "run_ablation.py", "prepare_none_finetune_ablation.py", "run_none_finetune_ablation.py",
@@ -34,8 +34,8 @@ def dataset_files(path):
 
 def prepare_paper(out_dir, run_root, data, refresh=False):
     import numpy as np
-    from polyemb.data.shape_cls import YanShapeDataset, stratified_split
-    from polyemb.tokenizer.tokenizer import TokenizerConfig
+    from polygon_ssl.data.shape_cls import YanShapeDataset, stratified_split
+    from polygon_ssl.tokenizer.tokenizer import TokenizerConfig
     from scripts._sensitivity_utils import geometry_ids
     ds = YanShapeDataset(data, TokenizerConfig(global_mode="none"))
     uniform = YanShapeDataset(data, TokenizerConfig(global_mode="none", resample_mode="equal_arclength"))

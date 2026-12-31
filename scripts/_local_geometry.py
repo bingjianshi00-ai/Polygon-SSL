@@ -5,7 +5,7 @@ import numpy as np
 from shapely.geometry import Polygon
 from sklearn.metrics import average_precision_score, f1_score
 
-from polyemb.tokenizer import PolygonTokenizer, TokenizerConfig, boundary_tokens, turning_angles
+from polygon_ssl.tokenizer import PolygonTokenizer, TokenizerConfig, boundary_tokens, turning_angles
 
 TOKENIZER = PolygonTokenizer(TokenizerConfig(global_mode="none"))
 N = TOKENIZER.config.n_points

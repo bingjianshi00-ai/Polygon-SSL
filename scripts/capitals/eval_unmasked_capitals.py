@@ -19,7 +19,7 @@ import torch
 from sklearn.metrics import confusion_matrix
 from threadpoolctl import threadpool_limits
 
-from polyemb.models.encoder import PolygonEncoder
+from polygon_ssl.models.encoder import PolygonEncoder
 from scripts.capitals import eval_capital_transfer as base
 from scripts._sensitivity_utils import file_sha256, read_json
 

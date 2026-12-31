@@ -21,8 +21,8 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from polyemb.lightning_modules.classify import load_pretrained_encoder
-from polyemb.tokenizer import PolygonTokenizer, TokenizerConfig
+from polygon_ssl.lightning_modules.classify import load_pretrained_encoder
+from polygon_ssl.tokenizer import PolygonTokenizer, TokenizerConfig
 
 
 def footprints():
@@ -44,7 +44,7 @@ def embed(checkpoint, polygons):
 
 def main():
     torch.set_num_threads(1)
-    with TemporaryDirectory(prefix="polyemb-") as tmp:
+    with TemporaryDirectory(prefix="polygon-ssl-") as tmp:
         folder = Path(tmp)
         corpus = folder / "footprints.parquet"
         polygons = list(footprints())

@@ -30,9 +30,9 @@ import torch
 from shapely import affinity
 from shapely.geometry import Polygon
 
-from polyemb.data.shape_cls import YanShapeDataset
-from polyemb.lightning_modules.classify import load_pretrained_encoder
-from polyemb.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
+from polygon_ssl.data.shape_cls import YanShapeDataset
+from polygon_ssl.lightning_modules.classify import load_pretrained_encoder
+from polygon_ssl.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
 from scripts._sensitivity_utils import tokenizer_config, identity_scores, class_ap
 
 

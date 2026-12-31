@@ -40,7 +40,7 @@ def test_none_plan_preserves_six_components_and_4x768(protocol, tmp_path):
 
 
 def small_plan(root, tmp_path):
-    from polyemb.data.shape_cls import YanShapeDataset, stratified_split
+    from polygon_ssl.data.shape_cls import YanShapeDataset, stratified_split
     data=read_json(root/'protocol.json')['yan']['path']
     ds=YanShapeDataset(data)
     split={k:v.tolist() for k,v in stratified_split(ds.labels.numpy(),seed=42).items()}
@@ -54,8 +54,8 @@ def small_plan(root, tmp_path):
 
 @pytest.mark.parametrize('variant',['full','linear_bias','uniform_sample'])
 def test_real_none_checkpoint_finetune_and_retrieval(protocol,tmp_path,variant):
-    from polyemb.lightning_modules.classify import load_pretrained_encoder
-    from polyemb.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
+    from polygon_ssl.lightning_modules.classify import load_pretrained_encoder
+    from polygon_ssl.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
     torch.set_num_threads(1)
     root,corpus=protocol
     cfg=tiny_config(root,corpus,tmp_path/'pretrain')
@@ -68,7 +68,7 @@ def test_real_none_checkpoint_finetune_and_retrieval(protocol,tmp_path,variant):
     assert hp['tokenizer_config']['global_mode']=='none'
     assert hp.get('position_bias')==VARIANTS[variant]['position_bias']
     plan=small_plan(root,tmp_path)
-    from polyemb.data.shape_cls import YanShapeDataset
+    from polygon_ssl.data.shape_cls import YanShapeDataset
     ds=YanShapeDataset(plan['data'])
     tok=PolygonTokenizer(TokenizerConfig(**hp['tokenizer_config']))
     assert np.array_equal(tok(ds.geoms[0])[1], np.zeros(6))

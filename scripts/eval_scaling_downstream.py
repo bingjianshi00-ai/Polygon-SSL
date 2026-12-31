@@ -30,9 +30,9 @@ from sklearn.preprocessing import StandardScaler
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from polyemb.data.shape_cls import YanShapeDataset, stratified_split, subsample_per_class
-from polyemb.lightning_modules.classify import load_pretrained_encoder
-from polyemb.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
+from polygon_ssl.data.shape_cls import YanShapeDataset, stratified_split, subsample_per_class
+from polygon_ssl.lightning_modules.classify import load_pretrained_encoder
+from polygon_ssl.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
 from scripts.eval_classic_shape_baselines import class_map, l2_normalize, transform_polygon
 
 SIZES = {"0p2M": 0.2, "0p5M": 0.5, "1p0M": 1.0, "2p0M": 2.0}

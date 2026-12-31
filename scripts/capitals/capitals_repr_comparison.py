@@ -39,7 +39,7 @@ from sklearn.preprocessing import StandardScaler
 
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO))
-from polyemb.tokenizer.features import global_descriptors
+from polygon_ssl.tokenizer.features import global_descriptors
 from scripts.eval_classic_shape_baselines import fourier_descriptor
 
 K, SEED, MIN_BLDG, N_PER = 64, 0, 1500, 3000

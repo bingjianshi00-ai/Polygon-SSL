@@ -29,9 +29,9 @@ from sklearn.preprocessing import StandardScaler
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from polyemb.data.shape_cls import stratified_split, subsample_per_class
-from polyemb.lightning_modules.classify import load_pretrained_encoder
-from polyemb.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
+from polygon_ssl.data.shape_cls import stratified_split, subsample_per_class
+from polygon_ssl.lightning_modules.classify import load_pretrained_encoder
+from polygon_ssl.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
 from scripts.eval_classic_shape_baselines import feature_matrix
 from scripts.eval_deep_baselines import (
     CNN1D,

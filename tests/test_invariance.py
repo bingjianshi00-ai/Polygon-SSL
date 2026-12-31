@@ -12,9 +12,9 @@ import numpy as np
 import pytest
 from shapely.geometry import Polygon
 
-from polyemb.tokenizer.features import boundary_tokens, global_descriptors
-from polyemb.tokenizer.resample import corner_preserving_resample, turning_angles, prepare_ring
-from polyemb.tokenizer.tokenizer import PolygonTokenizer
+from polygon_ssl.tokenizer.features import boundary_tokens, global_descriptors
+from polygon_ssl.tokenizer.resample import corner_preserving_resample, turning_angles, prepare_ring
+from polygon_ssl.tokenizer.tokenizer import PolygonTokenizer
 
 L_SHAPE = np.array([[0, 0], [4, 0], [4, 1.5], [1.5, 1.5], [1.5, 3], [0, 3]], dtype=float)
 RECTANGLE = np.array([[0, 0], [5, 0], [5, 2], [0, 2]], dtype=float)

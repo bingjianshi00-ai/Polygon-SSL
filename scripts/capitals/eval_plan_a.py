@@ -17,7 +17,7 @@ import torch
 from joblib import Parallel, delayed
 from threadpoolctl import threadpool_limits
 
-from polyemb.models.encoder import PolygonEncoder
+from polygon_ssl.models.encoder import PolygonEncoder
 from scripts._sensitivity_utils import file_sha256, read_json
 from scripts.capitals import eval_capital_transfer as base
 from scripts.capitals import eval_unmasked_capitals as unmasked

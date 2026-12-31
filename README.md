@@ -1,8 +1,8 @@
-# PolyEmb · 建筑轮廓的自监督表征学习
+# Polygon-SSL · 建筑轮廓的自监督表征学习
 
 [English quickstart](docs/quickstart.en.md) · [数据准备](docs/data.md) · [实验指南](docs/experiments.md) · [对照模型](baselines/README.md)
 
-PolyEmb 用多边形外环学习建筑形状表征。默认编码器沿边界采样 64 个点，将每个点的归一化边长、转角正弦与余弦、归一化半径送入带循环相对位置偏置的 Transformer，输出 **256 维向量**。这些向量可用于形状检索、少样本分类和跨城市比较。
+Polygon-SSL 用多边形外环学习建筑形状表征。默认编码器沿边界采样 64 个点，将每个点的归一化边长、转角正弦与余弦、归一化半径送入带循环相对位置偏置的 Transformer，输出 **256 维向量**。这些向量可用于形状检索、少样本分类和跨城市比较。
 
 ## 在 CPU 上试跑
 
@@ -75,7 +75,7 @@ python scripts/linear_probe.py --ckpt "$CKPT" --data "$DATA" \
 
 | 目录 | 内容 |
 | --- | --- |
-| [polyemb/](polyemb/) | 分词、数据读取、循环 Transformer、预训练与分类模块 |
+| [polygon_ssl/](polygon_ssl/) | 分词、数据读取、循环 Transformer、预训练与分类模块 |
 | [configs/](configs/) | 训练配置、迁移城市范围和可选数据源清单 |
 | [scripts/](scripts/) | 训练、评测、数据处理、实验批处理及绘图脚本 |
 | [baselines/](baselines/) | 第三方模型的适配代码与权重来源 |

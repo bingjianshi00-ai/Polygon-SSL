@@ -33,8 +33,8 @@ import torch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from polyemb.lightning_modules.pretrain import PolygonPretrainModule
-from polyemb.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
+from polygon_ssl.lightning_modules.pretrain import PolygonPretrainModule
+from polygon_ssl.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
 from scripts._sensitivity_utils import tokenizer_config
 
 CKPT = "runs/pretrain_5gpu/step0078000-val1.9561.ckpt"

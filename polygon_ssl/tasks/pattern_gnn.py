@@ -19,7 +19,7 @@ import torch.nn as nn
 from scipy.spatial import Delaunay
 from torch.utils.data import Dataset
 
-from polyemb.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
+from polygon_ssl.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
 
 
 def delaunay_edges(points: np.ndarray) -> np.ndarray:

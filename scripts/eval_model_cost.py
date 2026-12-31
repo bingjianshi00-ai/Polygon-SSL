@@ -23,7 +23,7 @@ import torch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from polyemb.lightning_modules.classify import load_pretrained_encoder
+from polygon_ssl.lightning_modules.classify import load_pretrained_encoder
 from scripts.eval_classic_shape_baselines import fourier_descriptor
 from scripts.eval_deep_baselines import CNN1D, GCN, cyclic_norm_adj
 

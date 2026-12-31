@@ -7,7 +7,7 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-from polyemb.models.encoder import PolygonEncoder
+from polygon_ssl.models.encoder import PolygonEncoder
 
 _ENCODER_KEYS = ("d_in", "g_in", "d_model", "n_heads", "n_layers", "d_ff", "n_points", "dropout", "position_bias")
 

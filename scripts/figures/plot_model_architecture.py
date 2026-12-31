@@ -140,7 +140,7 @@ class Diagram:
             import sys
             if str(ROOT) not in sys.path:
                 sys.path.insert(0, str(ROOT))
-            from polyemb.tokenizer.resample import corner_preserving_resample
+            from polygon_ssl.tokenizer.resample import corner_preserving_resample
             q = corner_preserving_resample(p, n_points=64, corner_deg=30)
             self.ax.scatter(q[:, 0], q[:, 1], s=8, c=BLUE_DARK, zorder=6)
             self.ax.scatter(p[:, 0], p[:, 1], s=24, c=RED, edgecolor="white", linewidth=.4, zorder=7)

@@ -14,10 +14,10 @@ import torch
 import torch.distributed as dist
 from torch.utils.data import DataLoader, Sampler
 
-from polyemb.data.pretrain_dataset import PretrainPolygonDataset, PolygonViewAugment
-from polyemb.lightning_modules.pretrain import PolygonPretrainModule
-from polyemb.tokenizer.resample import prepare_ring
-from polyemb.tokenizer.tokenizer import TokenizerConfig
+from polygon_ssl.data.pretrain_dataset import PretrainPolygonDataset, PolygonViewAugment
+from polygon_ssl.lightning_modules.pretrain import PolygonPretrainModule
+from polygon_ssl.tokenizer.resample import prepare_ring
+from polygon_ssl.tokenizer.tokenizer import TokenizerConfig
 from scripts._sensitivity_utils import file_sha256, mask_count, read_json, write_json, training_provenance
 
 

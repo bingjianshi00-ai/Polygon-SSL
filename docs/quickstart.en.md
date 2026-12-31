@@ -1,8 +1,8 @@
-# PolyEmb · Self-supervised building footprint embeddings
+# Polygon-SSL · Self-supervised building footprint embeddings
 
 [中文首页](../README.md) · [Data preparation](data.md) · [Experiments](experiments.md) · [Baseline sources](../baselines/README.md)
 
-PolyEmb samples a polygon’s exterior ring, encodes normalized edge lengths, turning angles and radii, and applies a Transformer with cyclic relative position bias. The default encoder returns a 256-dimensional vector for each footprint. The training code supports masked reconstruction, contrastive learning and a joint objective.
+Polygon-SSL samples a polygon’s exterior ring, encodes normalized edge lengths, turning angles and radii, and applies a Transformer with cyclic relative position bias. The default encoder returns a 256-dimensional vector for each footprint. The training code supports masked reconstruction, contrastive learning and a joint objective.
 
 ## Try it on CPU
 

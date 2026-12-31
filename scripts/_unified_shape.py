@@ -9,8 +9,8 @@ from torch.nn.utils.rnn import pad_sequence
 
 from baselines import di_ssl, polymp_dsc, psrt
 from scripts import _yan as common
-from polyemb.data.shape_cls import subsample_per_class
-from polyemb.models.encoder import PolygonEncoder
+from polygon_ssl.data.shape_cls import subsample_per_class
+from polygon_ssl.models.encoder import PolygonEncoder
 from scripts._sensitivity_utils import (
     file_sha256, geometry_ids, object_hash, read_json, validate_split,
 )
@@ -55,7 +55,7 @@ def protocol(smoke, device, batch):
                "scripts/_unified_shape.py", "scripts/run_unified_shape.py", "scripts/eval_city_transfer.py",
                "scripts/_sensitivity_utils.py", "scripts/eval_classic_shape_baselines.py",
                "scripts/_local_geometry.py", "scripts/_yan.py"]
-    sources.extend(str(p.relative_to(ROOT)) for p in sorted((ROOT / 'polyemb').rglob('*.py')))
+    sources.extend(str(p.relative_to(ROOT)) for p in sorted((ROOT / 'polygon_ssl').rglob('*.py')))
     return dict(smoke=smoke, device=device.type, torch=str(torch.__version__), numpy=np.__version__,
                 inputs=files, transfer_path=city["transfer"]["path"], yan_plan=digest, sources={k: file_sha256(ROOT / k) for k in sources},
                 frozen=FROZEN, training=TRAIN, budgets=BUDGETS[:1] if smoke else BUDGETS,

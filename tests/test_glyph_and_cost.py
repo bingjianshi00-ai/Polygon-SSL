@@ -16,7 +16,7 @@ from scripts.eval_matched_cost import (
 
 
 def test_budget_and_split_parity():
-    from polyemb.data.shape_cls import stratified_split, subsample_per_class
+    from polygon_ssl.data.shape_cls import stratified_split, subsample_per_class
 
     labels = np.repeat(np.arange(10), 146)
     groups = np.arange(len(labels)).astype(str)

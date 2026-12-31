@@ -50,7 +50,7 @@ def generate_configs(base, out_dir, run_root, protocol):
 def prepare_protocol(args):
     import pyarrow.parquet as pq
     import shapely
-    from polyemb.data.shape_cls import YanShapeDataset, subsample_per_class
+    from polygon_ssl.data.shape_cls import YanShapeDataset, subsample_per_class
     root = Path(args.protocol)
     path = root / "protocol.json"
     if path.exists():

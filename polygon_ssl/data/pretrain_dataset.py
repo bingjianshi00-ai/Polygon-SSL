@@ -17,9 +17,9 @@ import torch
 from shapely.geometry import Polygon
 from torch.utils.data import Dataset, get_worker_info
 
-from polyemb.tokenizer.features import ring_centroid_area
-from polyemb.tokenizer.resample import prepare_ring
-from polyemb.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
+from polygon_ssl.tokenizer.features import ring_centroid_area
+from polygon_ssl.tokenizer.resample import prepare_ring
+from polygon_ssl.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
 
 
 class PolygonViewAugment:

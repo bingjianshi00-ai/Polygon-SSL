@@ -35,8 +35,8 @@ from matplotlib.lines import Line2D
 REPO = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO)); sys.path.insert(0, str(REPO / "scripts"))
 from _pltcjk import setup_cjk
-from polyemb.lightning_modules.classify import load_pretrained_encoder
-from polyemb.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
+from polygon_ssl.lightning_modules.classify import load_pretrained_encoder
+from polygon_ssl.tokenizer.tokenizer import PolygonTokenizer, TokenizerConfig
 
 setup_cjk()
 CKPT = "runs/pretrain_5gpu/step0078000-val1.9561.ckpt"

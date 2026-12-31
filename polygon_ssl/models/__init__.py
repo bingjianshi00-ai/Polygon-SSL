@@ -1,6 +1,6 @@
-from polyemb.models.cyclic_transformer import CyclicRelativeBias, CyclicTransformer
-from polyemb.models.encoder import PolygonEncoder
-from polyemb.models.heads import (
+from polygon_ssl.models.cyclic_transformer import CyclicRelativeBias, CyclicTransformer
+from polygon_ssl.models.encoder import PolygonEncoder
+from polygon_ssl.models.heads import (
     ProjectionHead,
     ReconstructionHead,
     info_nce,
